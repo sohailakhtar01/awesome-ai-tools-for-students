@@ -425,6 +425,32 @@ Upload any academic paper and highlight confusing sections — Explainpaper expl
 
 ---
 
+
+#### 🟠 Whiteboard AI Tutor
+**by the Whiteboard AI Tutor contributors** · [Project and recorded lessons](https://github.com/molly554/whiteboard-ai-tutor)
+
+Replay model-written explanations as step-by-step whiteboards and inspect how the drawings were constructed. Students can use the recorded math and science examples to review visual reasoning; new lesson generation requires the local runner and API keys.
+
+| Attribute | Details |
+|-----------|---------|
+| **Free Tier** | ✅ Public recorded lessons and MIT-licensed source are free; playback needs no API key. |
+| **Paid Plan** | No hosted subscription; external model services may charge for new generation. |
+| **Best For** | Reviewing visual explanations, inspecting geometry steps, comparing model outputs. |
+| **Beginner Friendly** | 🟡 Moderate; browser playback is simple, while new generation needs Python setup. |
+| **Student Use Cases** | Replay a geometry proof, inspect board construction, compare visual explanations. |
+
+**Pros:**
+- Recorded lessons can be replayed without an API key.
+- Drawing steps and source protocol are inspectable.
+- Model comparisons include review notes and visible output artifacts.
+
+**Limitations:**
+- The public gallery contains recorded examples, not an unlimited live tutor.
+- New lessons require local setup and user-provided model API keys.
+- Generated diagrams can contain mathematical errors; maintainer benchmarks do not establish independent learning outcomes.
+
+---
+
 ### 💻 AI Coding Tools for Students
 
 > Tools that make learning to code faster and help CS students complete projects with confidence.
